@@ -1,0 +1,9 @@
+hosts:
+  webserver:
+    ssh_address: 127.0.0.1
+    ssh_port: 2222
+    identifier:
+      ssh_user: admin
+      ssh_password: root
+      ssh_key_file: ~/.ssh/debian_vps
+      sudo_password: root
